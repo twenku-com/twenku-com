@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>T文库</title>
+    <link>https://www.twenku.com/</link>
+    <description>twenku.com</description>
+    <language>zh-CN</language>
+    <atom:link href="https://www.twenku.com/feed.xml" rel="self" type="application/rss+xml"/>        <lastBuildDate>Mon, 07 Dec 2026 17:33:00 +0800</lastBuildDate>
+        <item>
+      <title>访松岭徐炼师</title>
+      <link>https://www.twenku.com/articles/202612-fang-song-ling-xu-lian-shi/</link>
+      <guid isPermaLink="true">https://www.twenku.com/articles/202612-fang-song-ling-xu-lian-shi/</guid>
+      <pubDate>Mon, 07 Dec 2026 17:33:00 +0800</pubDate>
+      <description><![CDATA[千仞峰头一谪仙，何时种玉已成田。 开经犹在松阴里，读到南华第几篇。 ——唐·施肩吾《访松岭徐炼师》]]></description>
+          </item>
+    <item>
+      <title>无根树</title>
+      <link>https://www.twenku.com/articles/202612-wu-gen-shu/</link>
+      <guid isPermaLink="true">https://www.twenku.com/articles/202612-wu-gen-shu/</guid>
+      <pubDate>Mon, 07 Dec 2026 13:50:00 +0800</pubDate>
+      <description><![CDATA[无根树，花正幽，贪恋荣华谁肯休？‌ ——明·张三丰《无根树》]]></description>
+      <category>随笔</category>    </item>
+    <item>
+      <title>hello world</title>
+      <link>https://www.twenku.com/articles/202612-hello-world/</link>
+      <guid isPermaLink="true">https://www.twenku.com/articles/202612-hello-world/</guid>
+      <pubDate>Mon, 07 Dec 2026 09:41:00 +0800</pubDate>
+      <description><![CDATA[hello world, test again!]]></description>
+      <category>随笔</category>    </item>
+  </channel>
+</rss>
