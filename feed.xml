@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>T文库</title>
+    <link>https://www.twenku.com/</link>
+    <description>twenku.com</description>
+    <language>zh-CN</language>
+    <atom:link href="https://www.twenku.com/feed.xml" rel="self" type="application/rss+xml"/>        <lastBuildDate>Tue, 15 Dec 2026 19:05:00 +0800</lastBuildDate>
+        <item>
+      <title>大象无形，大音希声</title>
+      <link>https://www.twenku.com/articles/202612-da-xiang-wu-xing/</link>
+      <guid isPermaLink="true">https://www.twenku.com/articles/202612-da-xiang-wu-xing/</guid>
+      <pubDate>Tue, 15 Dec 2026 19:05:00 +0800</pubDate>
+      <description><![CDATA[你驾驭不住的东西才会显象。 情绪驾驭不住，则怒气挂脸； 财富驾驭不住，则铜臭外露； 权力驾驭不住，则盛气凌人。 所以真正的贵人没有骄奢气，真正的高手没有刀剑气，真正的美人也没有造作姿。 所谓大象无形，大音希声，只要内在全然驾驭，外在就会返璞…]]></description>
+      <category>随笔</category>    </item>
+    <item>
+      <title>Agentic Design Patterns - 智能体设计模式 (中英文)</title>
+      <link>https://www.twenku.com/articles/agentic-design-patterns-202612/</link>
+      <guid isPermaLink="true">https://www.twenku.com/articles/agentic-design-patterns-202612/</guid>
+      <pubDate>Mon, 14 Dec 2026 11:35:00 +0800</pubDate>
+      <description><![CDATA[这本在线指南聚焦在构建智能、自主AI系统时的真实挑战，在理论与工程实践之间搭起桥梁，正好契合当下行业需求。 对任何希望认真打造可落地 AI 系统的人而言，它都是极具价值的参考。 若你是工程师、研究员或产品经理，正准备从基础大语言模型应用迈向…]]></description>
+      <category>技术</category>    </item>
+    <item>
+      <title>访松岭徐炼师</title>
+      <link>https://www.twenku.com/articles/202612-fang-song-ling-xu-lian-shi/</link>
+      <guid isPermaLink="true">https://www.twenku.com/articles/202612-fang-song-ling-xu-lian-shi/</guid>
+      <pubDate>Mon, 07 Dec 2026 17:33:00 +0800</pubDate>
+      <description><![CDATA[千仞峰头一谪仙，何时种玉已成田。 开经犹在松阴里，读到南华第几篇。 ——唐·施肩吾《访松岭徐炼师》]]></description>
+      <category>随笔</category>    </item>
+    <item>
+      <title>无根树</title>
+      <link>https://www.twenku.com/articles/202612-wu-gen-shu/</link>
+      <guid isPermaLink="true">https://www.twenku.com/articles/202612-wu-gen-shu/</guid>
+      <pubDate>Mon, 07 Dec 2026 13:50:00 +0800</pubDate>
+      <description><![CDATA[无根树，花正幽，贪恋荣华谁肯休？‌ ——明·张三丰《无根树》]]></description>
+      <category>随笔</category>    </item>
+  </channel>
+</rss>
